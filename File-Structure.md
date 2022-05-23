@@ -7,23 +7,23 @@
 
 ### File explanations
 ```
-📦Profiles > The GitHub repository
- ┣ 📂.github > The GitHub ecosystem files
- ┃ ┣ 📂ISSUE_TEMPLATE > GitHub issue templates
+📦Profiles >> The GitHub repository
+ ┣ 📂.github >> The GitHub ecosystem files
+ ┃ ┣ 📂ISSUE_TEMPLATE >> GitHub issue templates
  ┃ ┃ ┣ 📜bug_report.yml
  ┃ ┃ ┣ 📜config.yml
  ┃ ┃ ┗ 📜feature_request.yml
- ┃ ┣ 📂workflows > GitHub Actions workflows
+ ┃ ┣ 📂workflows >> GitHub Actions workflows
  ┃ ┃ ┣ 📜codeql-analysis.yml
  ┃ ┃ ┣ 📜dependency-review.yml
  ┃ ┃ ┗ 📜greetings.yml
- ┃ ┣ 📜dependabot.yml > Dependency updater
- ┃ ┣ 📜profiles-header.png > Header image as GitHub documentation content
+ ┃ ┣ 📜dependabot.yml >> Dependency updater
+ ┃ ┣ 📜profiles-header.png >> Header image as GitHub documentation content
  ┃ ┗ 📜pull_request_template.md
- ┣ 📂docs > Contribution guidelines
+ ┣ 📂docs >> Contribution guidelines
  ┃ ┣ 📜code_of_conduct.md
  ┃ ┗ 📜contributing.md
- ┣ 📂server > The back end
+ ┣ 📂server >> The back end
  ┃ ┣ 📂database
  ┃ ┣ 📜.gitignore
  ┃ ┗ 📜package.json
@@ -65,7 +65,7 @@
  ┃ ┣ 📜package.json
  ┃ ┗ 📜README.md
  ┣ 📜.gitignore
- ┣ 📜LICENSE > The Apache 2.0 license
- ┣ 📜README.md > The GitHub ReadMe written in Markdown
- ┗ 📜SECURITY.md > The Security Policy
+ ┣ 📜LICENSE >> The Apache 2.0 license
+ ┣ 📜README.md >> The GitHub ReadMe written in Markdown
+ ┗ 📜SECURITY.md >> The Security Policy
 ```
