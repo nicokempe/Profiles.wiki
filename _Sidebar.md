@@ -1,1 +1,0 @@
-[Discord](https://discord.com/invite/t9frQmmqPe)
