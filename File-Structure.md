@@ -1,10 +1,10 @@
-## File Structure
+## Structure concept
 - The **root** of the repository contains documentation, content for GitHub, and non-program content.
 - The Vue 3 project on which the **front end** is written with Vue can be found in the **website directory**.
 - The **back end**, which was written in JavaScript with Express.js, is located in the **server directory**. MongoDB was used as the database.
 
 
-### Here are explanations of each file:
+### File explanations
 ```
 📦Profiles > The GitHub repository
  ┣ 📂.github > The GitHub ecosystem files
